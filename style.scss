@@ -1,11 +1,13 @@
-*, *::after, *::before {
+*,
+*::after,
+*::before {
   box-sizing: border-box;
 }
 body {
   padding: 0;
   margin: 0;
   background-color: #193549;
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-weight: 400;
   font-size: 16px;
   // 400, 700, 900
@@ -14,20 +16,20 @@ img {
   max-width: 100%;
 }
 .resume-container {
-  background-color: #FFFFFF;
+  background-color: #ffffff;
   max-width: 900px;
   margin: 0 auto;
   display: block;
-  @media(min-width: 768px) {
+  @media (min-width: 768px) {
     display: flex;
     justify-content: space-between;
   }
   .left-sidebar {
     flex: 1;
-    background-color: #F4F4F4;
+    background-color: #f4f4f4;
     color: #444441;
     padding: 60px 45px;
-    @media(min-width: 768px) {
+    @media (min-width: 768px) {
       margin-right: 45px;
     }
     img {
@@ -42,7 +44,7 @@ img {
       font-size: 1.4em;
       padding: 10px 5px;
       border-radius: 25px;
-      color: #FFFFFF;
+      color: #ffffff;
       background-color: #444440;
       text-align: center;
       margin: 40px 0 20px;
@@ -67,16 +69,17 @@ img {
     ul.skills {
       padding: 0;
       li {
-        line-height: 3;
+        line-height: 1.5;
+        margin-bottom: 15px;
       }
     }
   }
   .main-body {
     padding: 60px 30px;
     flex: 2;
-    color: #4C4D4F;
-    background-color: #FFFFFF;
-    h1{
+    color: #4c4d4f;
+    background-color: #ffffff;
+    h1 {
       font-size: 3.5em;
       font-weight: 400;
       color: #333132;
@@ -92,11 +95,11 @@ img {
     }
     h2.secondary {
       text-transform: uppercase;
-      color: #322D2E;
+      color: #322d2e;
       font-size: 1.5em;
       font-weight: 900;
       i {
-        color: #EA4335;
+        color: #ea4335;
         font-size: 1.7em;
       }
     }
@@ -105,18 +108,18 @@ img {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background-color: #E9EBEC;
+      background-color: #e9ebec;
       padding: 4px 7px;
       border: 1px solid #d2d3d4;
       border-radius: 4px;
       p {
         font-size: 1.1em;
-        color: #4C4D4F;
+        color: #4c4d4f;
         margin: 0;
       }
     }
     h3 {
-      color: #3D3D3E;
+      color: #3d3d3e;
       font-weight: 900;
     }
     p.job-detail {
@@ -124,14 +127,14 @@ img {
       font-size: 1em;
     }
     .ref {
-      background-color: #EA4335;
+      background-color: #ea4335;
       display: block;
-      @media(min-width: 768px) {
+      @media (min-width: 768px) {
         display: flex;
         justify-content: space-between;
       }
       .col {
-        background-color: #DEE1E6;
+        background-color: #dee1e6;
         padding: 20px;
         border: 1px solid #ebf0f7;
         p {

@@ -1,4 +1,6 @@
-*, *::after, *::before {
+*,
+*::after,
+*::before {
   -webkit-box-sizing: border-box;
           box-sizing: border-box;
 }
@@ -17,7 +19,7 @@ img {
 }
 
 .resume-container {
-  background-color: #FFFFFF;
+  background-color: #ffffff;
   max-width: 900px;
   margin: 0 auto;
   display: block;
@@ -36,7 +38,7 @@ img {
   -webkit-box-flex: 1;
       -ms-flex: 1;
           flex: 1;
-  background-color: #F4F4F4;
+  background-color: #f4f4f4;
   color: #444441;
   padding: 60px 45px;
 }
@@ -57,7 +59,7 @@ img {
   font-size: 1.4em;
   padding: 10px 5px;
   border-radius: 25px;
-  color: #FFFFFF;
+  color: #ffffff;
   background-color: #444440;
   text-align: center;
   margin: 40px 0 20px;
@@ -83,15 +85,16 @@ img {
   padding: 0;
 }
 .resume-container .left-sidebar ul.skills li {
-  line-height: 3;
+  line-height: 1.5;
+  margin-bottom: 15px;
 }
 .resume-container .main-body {
   padding: 60px 30px;
   -webkit-box-flex: 2;
       -ms-flex: 2;
           flex: 2;
-  color: #4C4D4F;
-  background-color: #FFFFFF;
+  color: #4c4d4f;
+  background-color: #ffffff;
 }
 .resume-container .main-body h1 {
   font-size: 3.5em;
@@ -109,12 +112,12 @@ img {
 }
 .resume-container .main-body h2.secondary {
   text-transform: uppercase;
-  color: #322D2E;
+  color: #322d2e;
   font-size: 1.5em;
   font-weight: 900;
 }
 .resume-container .main-body h2.secondary i {
-  color: #EA4335;
+  color: #ea4335;
   font-size: 1.7em;
 }
 .resume-container .main-body .job-info {
@@ -128,18 +131,18 @@ img {
   -webkit-box-align: center;
       -ms-flex-align: center;
           align-items: center;
-  background-color: #E9EBEC;
+  background-color: #e9ebec;
   padding: 4px 7px;
   border: 1px solid #d2d3d4;
   border-radius: 4px;
 }
 .resume-container .main-body .job-info p {
   font-size: 1.1em;
-  color: #4C4D4F;
+  color: #4c4d4f;
   margin: 0;
 }
 .resume-container .main-body h3 {
-  color: #3D3D3E;
+  color: #3d3d3e;
   font-weight: 900;
 }
 .resume-container .main-body p.job-detail {
@@ -147,7 +150,7 @@ img {
   font-size: 1em;
 }
 .resume-container .main-body .ref {
-  background-color: #EA4335;
+  background-color: #ea4335;
   display: block;
 }
 @media (min-width: 768px) {
@@ -161,7 +164,7 @@ img {
   }
 }
 .resume-container .main-body .ref .col {
-  background-color: #DEE1E6;
+  background-color: #dee1e6;
   padding: 20px;
   border: 1px solid #ebf0f7;
 }
